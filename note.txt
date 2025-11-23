@@ -1,0 +1,11 @@
+1. Khởi tạo dự án
+npx create-expo-app my-app --template blank
+
+2. Sử dụng Bottom tab của React Navigation
+npm install @react-navigation/bottom-tabs
+
+3. Cài đặt Stack cho các màn hình
+npm install @react-navigation/stack
+
+4. Cài đặt drawer
+npm install @react-navigation/drawer
